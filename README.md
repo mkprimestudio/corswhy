@@ -9,7 +9,7 @@ Wildcard origin with credentials.
 Access-Control-Allow-Origin: * can never be used with credentials.
 ```
 
-Live: **https://mkprimestudio.github.io/corswhy/**
+Live: **https://corswhy.pages.dev/** (mirror: https://mkprimestudio.github.io/corswhy/)
 
 ## Why this exists
 
@@ -77,6 +77,6 @@ MIT, see [`LICENSE`](LICENSE). Built by [Mohamed Kamal](https://github.com/mkpri
 
 كل حاجة بتحصل في المتصفح، مفيش رفع ولا سيرفر.
 
-**اللينك:** https://mkprimestudio.github.io/corswhy/
+**اللينك:** https://corswhy.pages.dev/
 
 </div>
