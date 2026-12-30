@@ -1,0 +1,10 @@
+{
+  "name": "corswhy",
+  "version": "1.0.0",
+  "description": "Name the CORS rule that failed and get the exact header to add. Runs in your browser.",
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["cors", "cors-error", "debug", "browser", "headers", "preflight", "offline"],
+  "author": "Mohamed Kamal",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mkprimestudio/corswhy.git" }
+}
